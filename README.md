@@ -8,11 +8,9 @@
 </p>
 
 <p align="center">
-  <!-- macOS download - enable when the macOS build is ready
   <a href="https://github.com/forion-dev/orbit-releases/releases/download/desktop-test/Forion-Orb-macOS.dmg">
     <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-mac.png" alt="Download Orb for macOS" width="320">
   </a><br><br>
-  -->
   <a href="https://github.com/forion-dev/orbit-releases/releases/download/desktop-test/Forion-Orb-Windows-x64.exe">
     <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-windows.png" alt="Download Orb for Windows" width="320">
   </a><br><br>
@@ -30,7 +28,7 @@
 </p>
 
 <p align="center">
-  <sub>Desktop builds are unsigned test builds while signing is being prepared. Windows may show a security warning. Android installs are signed.</sub>
+  <sub>Desktop builds are unsigned test builds while signing is being prepared. Windows may show a security warning; on macOS, right-click the app and choose Open. Android installs are signed.</sub>
 </p>
 
 <p align="center">
