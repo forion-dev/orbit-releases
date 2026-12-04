@@ -8,18 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/forion-dev/orbit-releases/releases/download/desktop-test/Forion-Orb-macOS.dmg">
-    <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-mac.png" alt="Download Orb for macOS" width="320">
-  </a><br><br>
-  <a href="https://github.com/forion-dev/orbit-releases/releases/download/desktop-test/Forion-Orb-Windows-x64.exe">
+  <a href="https://github.com/forion-dev/orbit-releases/releases/latest/download/Forion-Orb-Windows-x64.exe">
     <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-windows.png" alt="Download Orb for Windows" width="320">
-  </a><br><br>
-  <a href="https://github.com/forion-dev/orbit-releases/releases/download/desktop-test/Forion-Orb-Linux-x86_64.AppImage">
-    <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-linux.png" alt="Download Orb for Linux" width="320">
   </a><br><br>
   <a href="https://github.com/forion-dev/orbit-releases/releases/download/android/Orb.apk">
     <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-android.png" alt="Download Orb for Android" width="320">
   </a>
+  <!-- Linux and macOS downloads appear here when their build environments are available. -->
   <!-- App Store download - enable when the listing is ready
   <a href="https://apps.apple.com/app/id6801531099">
     <img src="https://raw.githubusercontent.com/forion-dev/orbit-releases/main/assets/forion-orb-ios.png" alt="Open the App Store" width="320">
@@ -28,10 +23,11 @@
 </p>
 
 <p align="center">
-  <sub>Desktop builds are unsigned test builds while signing is being prepared. Windows may show a security warning; on macOS, right-click the app and choose Open. Android installs are signed.</sub>
+  <sub>Windows 10 and 11, 64-bit. The Windows installer is not code-signed yet, so Windows may show a SmartScreen warning. Android installs are signed with the production key.</sub>
 </p>
 
 <p align="center">
+  <a href="https://github.com/forion-dev/orbit-releases/releases">Releases</a> ·
   <a href="https://forion.ai">Forion</a> ·
   <a href="https://forion.ai/orb">Orb</a> ·
   <a href="https://forion.ai/docs">Docs</a> ·
